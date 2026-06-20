@@ -1,0 +1,63 @@
+{
+  "baseUrl": "https://fo.demo.prestashop.com",
+  "locale": "en",
+
+  "search": {
+    "validTerm": "Mug",
+    "invalidTerm": "xyznotaproduct12345",
+    "partialTerm": "T-shirt"
+  },
+
+  "categories": {
+    "clothes": "Clothes",
+    "accessories": "Accessories",
+    "art": "Art"
+  },
+
+  "products": {
+    "mug": {
+      "name": "Mug",
+      "searchTerm": "Mug",
+      "expectedMinPrice": 10
+    },
+    "tshirt": {
+      "name": "Hummingbird Printed T-Shirt",
+      "searchTerm": "T-shirt",
+      "expectedMinPrice": 20
+    }
+  },
+
+  "users": {
+    "valid": {
+      "email": "pub@prestashop.com",
+      "password": "prestashop_demo",
+      "firstName": "John",
+      "lastName": "DOE"
+    },
+    "invalid": {
+      "email": "invalid@test.com",
+      "password": "wrongpassword123"
+    }
+  },
+
+  "registration": {
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "testuser_{{timestamp}}@mailtest.com",
+    "password": "Test@1234",
+    "birthday": "1990-01-15"
+  },
+
+  "checkout": {
+    "address": "123 Test Street",
+    "city": "Paris",
+    "postcode": "75001",
+    "country": "France",
+    "phone": "0123456789"
+  },
+
+  "errors": {
+    "authFailed": "Authentication failed",
+    "emptyCart": "Your cart is empty"
+  }
+}
